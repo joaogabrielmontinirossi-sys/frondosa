@@ -1,5 +1,5 @@
 /* Frondosa — service worker da versão web: guarda o app para abrir sem internet. */
-const VERSION = 'frondosa-1.0.0-e1';
+const VERSION = 'frondosa-1.0.0-e1-pdw1';
 const FILES = ['./', 'index.html', 'elo.js', 'app.css', 'store.js', 'tree.js', 'sync.js', 'app.js', 'logo.svg', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'];
 
 self.addEventListener('install', e => {
